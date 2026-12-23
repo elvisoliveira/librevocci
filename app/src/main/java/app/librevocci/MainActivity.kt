@@ -1,4 +1,4 @@
-package app.voxlibre
+package app.librevocci
 
 import android.Manifest
 import android.app.Application
@@ -108,7 +108,7 @@ fun RingApp(vm: RingViewModel = viewModel()) {
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = BgChrome),
                 title = {
                     Column {
-                        Text("VoxLibre", fontWeight = FontWeight.Bold)
+                        Text("LibreVocci", fontWeight = FontWeight.Bold)
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             val dot = if (vm.connected) Lime else if (vm.statusText == "disconnected") Color(0xFF6B7280) else Color(0xFFF5A623)
                             Box(Modifier.size(8.dp).clip(CircleShape).background(dot))

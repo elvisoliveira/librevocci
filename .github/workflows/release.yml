@@ -28,12 +28,12 @@ jobs:
       - name: Stage APK
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk "dist/voxlibre-${GITHUB_REF_NAME}.apk"
+          cp app/build/outputs/apk/release/app-release.apk "dist/librevocci-${GITHUB_REF_NAME}.apk"
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: voxlibre-apk
+          name: librevocci-apk
           path: dist/*.apk
 
       - name: Attach APK to release

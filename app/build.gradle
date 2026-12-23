@@ -4,10 +4,10 @@ plugins {
     id 'org.jetbrains.kotlin.plugin.compose'
 }
 android {
-    namespace 'app.voxlibre'
+    namespace 'app.librevocci'
     compileSdk 35
     defaultConfig {
-        applicationId 'app.voxlibre'
+        applicationId 'app.librevocci'
         minSdk 31
         targetSdk 34
         versionCode 1

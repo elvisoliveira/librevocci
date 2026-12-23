@@ -4,7 +4,7 @@ Fetch the USER ID and BIND KEY for your Vocci ring, using your own account.
 
 The ring's binding is gated by a per-ring secret (BIND KEY) and your account id
 (USER ID). Both are minted by Vocci's backend and are NOT stored on the ring, so
-VoxLibre needs you to supply them once. This script logs into your Vocci account
+LibreVocci needs you to supply them once. This script logs into your Vocci account
 (Clerk, email + password) and reads them back from the server:
 
   1. POST clerk.vocci.ai/v1/client/sign_ins            (identifier = email)

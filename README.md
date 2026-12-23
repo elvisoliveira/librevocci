@@ -1,4 +1,4 @@
-# VoxLibre
+# LibreVocci
 
 An independent, **offline** Android companion for the Vocci smart ring
 (`com.gygeslabs.odinclient` / "Timon", Nordic nRF5340). Connects over the phone's
@@ -81,7 +81,7 @@ library only; no dependencies.
 cd ring-tester
 ANDROID_HOME=/path/to/android/sdk gradle :app:assembleDebug
 adb install -r app/build/outputs/apk/debug/app-debug.apk
-adb shell pm grant app.voxlibre android.permission.BLUETOOTH_CONNECT
+adb shell pm grant app.librevocci android.permission.BLUETOOTH_CONNECT
 ```
 Kotlin + Jetpack Compose UI over a headless Java BLE/protocol/audio core
 (`RingEngine` facade → `RingProtocol` / `RingLibrary` / `RingConfig` / `RingGestures` /

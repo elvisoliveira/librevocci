@@ -1,4 +1,4 @@
-package app.voxlibre;
+package app.librevocci;
 
 import android.content.Context;
 import android.os.Handler;
@@ -22,7 +22,7 @@ import java.util.Locale;
  * </ul>
  */
 public class RingEngine implements RingProtocol.Sink, RingLibrary.Net, RingLibrary.Out {
-    static final String TAG = "VoxLibre";
+    static final String TAG = "LibreVocci";
 
     /** Model of a recording (on ring and/or downloaded). */
     public static class Rec {

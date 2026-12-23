@@ -1,4 +1,4 @@
-package app.voxlibre;
+package app.librevocci;
 
 import android.content.Context;
 import android.media.MediaCodec;

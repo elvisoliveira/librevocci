@@ -1,4 +1,4 @@
-package app.voxlibre;
+package app.librevocci;
 
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothGatt;

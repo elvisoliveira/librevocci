@@ -1,3 +1,3 @@
--keep class app.voxlibre.RingViewModel { <init>(android.app.Application); }
--keep class app.voxlibre.RingEngine { *; }
--keep class app.voxlibre.RingEngine$* { *; }
+-keep class app.librevocci.RingViewModel { <init>(android.app.Application); }
+-keep class app.librevocci.RingEngine { *; }
+-keep class app.librevocci.RingEngine$* { *; }
