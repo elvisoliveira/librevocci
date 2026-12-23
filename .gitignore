@@ -12,5 +12,9 @@
 *.keystore
 *.jks
 
+# Python
+__pycache__/
+*.pyc
+
 # reference dumps (not needed in VCS)
 /reference/
